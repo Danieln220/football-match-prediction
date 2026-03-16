@@ -14,6 +14,8 @@ This project was built as part of a data analysis hackathon at **Developers Inst
 
 ```
 ├── Footballprediction.py                 # Main project file (all steps)
+├── Hackaton.twb                          # Tableau dashboard workbook
+├── football_data.csv                     # Local copy of the dataset
 ├── football_results_for_dashboard.csv    # Output file for Tableau dashboard
 ├── chart_01_outcome_distribution.png     # Match outcome bar chart
 ├── chart_02_outcomes_by_league.png       # Outcomes by league (stacked bar)
